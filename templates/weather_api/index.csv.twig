@@ -1,0 +1,4 @@
+name,country,date,celsius,fahrenheit
+{% for measurement in measurements %}
+{{ name }},{{ country }},{{ measurement.date|date('Y-m-d') }},{{ measurement.temperature }},{{ measurement.fahrenheit }}
+{% endfor %}
